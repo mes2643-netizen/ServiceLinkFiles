@@ -1,0 +1,87 @@
+<html>
+    <head>
+    <style>
+        .topbar {
+            display: flex;
+            height: 50px; 
+            width: 100%; 
+            background-color: rgb(12, 48, 82); 
+            align-items: center;
+
+        }
+        .sidebar {
+            display: flex;
+            padding: 15px;
+            flex-direction: column;
+            background-color: white;
+            width: 180px;
+            min-height: 300px;
+            height: 51.48%;
+            justify-content: space-between;
+        }
+
+        .sidebar button {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-family: sans-serif;
+            border: 1px solid rgb(105, 120, 135);
+            border-radius: 15px;
+            background-color: white;
+            transition-duration: .4s;
+        }
+        .sidebar button:hover {
+            background-color: rgb(235, 245, 255);
+            color: white;
+            box-shadow: 0 4px 8px 0 rgb(105, 120, 135);
+            font-weight: bold;
+        }
+        .sidebar button.active {
+            background-color: rgb(232, 242, 255);
+            border-color: rgb(26, 111, 224);
+            font-weight: bold;
+        }
+        .sidebar button.active p {
+            color: rgb(26, 111, 224) !important;
+        }
+        input {
+            color: rgb(105, 120, 135);
+        }
+    </style>
+    </head>
+
+        <body style="background: rgb(248, 250, 252); padding: 0; margin: 0;">
+
+            <div class = "topbar">
+                <h3 style = "font-family: sans-serif; color: white; position: relative;
+                left: 50px;"> Service Link</h3>
+                <p style = "font-family: sans-serif; font-size: x-large; color: white; margin-left: 15%;">
+                    <strong>Good Morning Y/N!</strong>
+                </p>
+            </div>
+
+            <div style="display: flex;">
+
+            <div class = "sidebar">
+                <button class = "active" onclick="window.location.href = 'welcomescreen.html'">
+                    <p style= "color: rgb(105, 120, 135);">⌂ Home</p>
+                </button>
+                <button onclick="window.location.href = 'oppurtunities.html'">
+                    <p style= "color: rgb(105, 120, 135);">▣ Opportunities</p>
+                </button>
+                <button onclick="window.location.href = 'message_page.html'">
+                    <p style= "color: rgb(105, 120, 135);">▢ Messages</p>
+                </button>
+                <button onclick="window.location.href = 'user_profile.html'">
+                    <p style= "color: rgb(105, 120, 135);">♙ Profile</p>
+                </button>
+                </div>
+                <main style="flex: 1; padding: 20px 40px;">
+        <input placeholder="⌕ Search opportunities, organizations..."
+               style="width: 100%; height: 50px; box-sizing: border-box; padding: 0 20px;
+                      border: 1px solid rgb(105, 120, 135); border-radius: 15px;
+                      font-family: sans-serif; font-size: medium;">
+    </main>
+
+</div>
+</body>
