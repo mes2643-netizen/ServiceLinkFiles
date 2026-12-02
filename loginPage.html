@@ -1,8 +1,75 @@
 <html>
-  <head>
-    
-  </head>
-  <body>
-    <h1> Login </h1>
-  </body>
+
+    <head>
+    <style>
+        body {
+            margin: 0;
+            min-height: 100vh;
+            background-color: rgb(248, 250, 252);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .header-row {
+            display: flex;
+            align-items: top;
+            gap: 130px;
+        }
+        .desc-div {
+            background-color: rgb(12, 48, 82); 
+            font-family:sans-serif;
+            text-align: center; 
+            width: 20%; 
+            height: 40%; 
+            padding: 50px; 
+            border-radius: 50px;
+            margin-right: 25%;
+        }
+        .desc-div h3 {
+            white-space: nowrap;
+            color: white;
+            position: relative;
+            top: 20px;
+        }
+        .desc-div p {
+            color: white;
+            position: relative;
+            top: 80px;
+        }
+    </style>
+    </head>
+    <body>
+            <div class = "desc-div">               
+                <h1 style = "color: white;">ServiceLink</h1>
+                <h3>Connect. Serve. Make an impact</h4>
+                <p>A platform for community service<br> 
+                opportunites, volunteers, and <br>
+                organizations - all in one place</p>
+            </div>
+            <div class = "login-dev" style="border-radius: 50px;border: 2px solid rgb(215, 225, 235); background-color: white;
+            font-family: sans-serif; width: 30%; height: 47%; padding: 15px; margin-left: -20%;">
+                <div class = "header-row"> 
+                    <h3 style = "margin-left: 25%; font-family: sans-serif; color: rgb(12, 48, 82);">Log in</h3>
+                    <h3 style = "align-self: center; font-family: sans-serif; color: rgb(12, 48, 82);">Sign up</h3>
+                </div>
+                <div>
+                    <h4 style = "font-family: sans-serif; color: rgb(105, 120, 135); position: relative; top: 40px;">Email Address:</h4>
+                </div>
+                <div style = "border: 1px solid rgb(105, 120, 135); border-radius: 15px; margin-top: 10%; " >
+                    <input style = "font-family: sans-serif; color: rgb(105, 120, 135); margin-left: 5%; border: 0px;"></input>
+                </div>
+                <div>
+                    <h4 style = "font-family: sans-serif; color: rgb(105, 120, 135); position: relative; top: 40px;">Password:</h4>
+                </div>
+                <div style = "border: 1px solid rgb(105, 120, 135); border-radius: 15px; margin-top: 10%;"> 
+                    <input style = "font-family: sans-serif; color: rgb(105, 120, 135); margin-left: 5%; border: 0px;"></input>
+                </div>
+                <button  
+                style = "padding: 0;display: flex; background-color: rgb(28, 112, 230); height: 75px; width: 100px; border: 0px;
+                border-radius: 15px; position: relative; top: 90px; left: 200px; font-family: sans-serif; font-size: medium; align-items: center;
+                justify-content: center; transition-duration: .4s;" >
+                        <p style = "color: white;"><strong>Log In</strong></p>
+                </button>
+            </div>
+    </body>
 </html>
