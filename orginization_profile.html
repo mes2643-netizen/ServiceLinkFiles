@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html>
+    <head>
+    <style>
+        .topbar {
+            display: flex;
+            height: 50px;
+            width: 100%;
+            background-color: rgb(12, 48, 82);
+            align-items: center;
+        }
+        .sidebar {
+            display: flex;
+            padding: 15px;
+            flex-direction: column;
+            background-color: white;
+            width: 180px;
+            min-height: 300px;
+            justify-content: space-between;
+        }
+        .sidebar button {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-family: sans-serif;
+            border: 1px solid rgb(105, 120, 135);
+            border-radius: 15px;
+            background-color: white;
+            transition-duration: .4s;
+        }
+        .sidebar button:hover {
+            background-color: rgb(235, 245, 255);
+            box-shadow: 0 4px 8px 0 rgb(105, 120, 135);
+            font-weight: bold;
+        }
+        .sidebar button.active {
+            background-color: rgb(235, 245, 255);
+            border-color: rgb(26, 111, 224);
+            font-weight: bold;
+        }
+        .sidebar button.active p {
+            color: rgb(26, 111, 224) !important;
+        }
+
+        .cards { display: flex; gap: 24px; margin-top: 20px; }
+        .card {
+            flex: 1;
+            max-width: 235px;
+            background: white;
+            padding: 14px;
+            border-radius: 28px;
+            border: 1px solid rgb(105, 120, 135);
+            font-family: sans-serif;
+            color: rgb(12, 48, 82);
+            transition-duration: .4s;
+        }
+        .card:hover { box-shadow: 0 4px 8px 0 rgb(105, 120, 135); }
+        .card .thumb {
+            height: 80px;
+            background: rgb(235, 245, 255);
+            border: 1px solid rgb(105, 120, 135);
+            border-radius: 15px;
+        }
+        .card small { color: rgb(105, 120, 135); line-height: 1.8; }
+        .card button {
+            width: 100%;
+            margin-top: 14px;
+            padding: 12px;
+            border: none;
+            border-radius: 8px;
+            background: rgb(26, 111, 224);
+            color: white;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        input {
+            color: rgb(105, 120, 135);
+        }
+    </style>
+    </head>
+
+    <body style="background: rgb(248, 250, 252); padding: 0; margin: 0;">
+
+        <div class="topbar">
+            <h3 style="font-family: sans-serif; color: white; position: relative; left: 50px;">Service Link</h3>
+                        <p style="font-family: sans-serif; font-size: x-large; color: white; margin-left: 15%;">
+                <strong>Good Morning Y/N!</strong>
+            </p>
+        </div>
+
+        <div style="display: flex;">
+        <div class="sidebar">
+            <button class="active"><p style="color: rgb(105, 120, 135);">⌂ Home</p></button>
+            <button><p style="color: rgb(105, 120, 135);">▣ Opportunities</p></button>
+            <button><p style="color: rgb(105, 120, 135);">▢ Messages</p></button>
+            <button><p style="color: rgb(105, 120, 135);">♙ Profile</p></button>
+        </div>
+            <main style="flex: 1; padding: 20px 40px; max-width: 800px;">
+                <input placeholder="⌕ Search opportunities, organizations..."
+                       style="width: 100%; height: 50px; box-sizing: border-box; padding: 0 20px;
+                              border: 1px solid rgb(105, 120, 135); border-radius: 15px;
+                              font-family: sans-serif; font-size: medium;">
+
+                <p style="font-family: sans-serif; color: rgb(105, 120, 135);">
+                    Here are some community service opportunities near you.
+                </p>
+                <h2 style="font-family: sans-serif; color: rgb(12, 48, 82);">
+                    Featured Opportunities From Your Organizations
+                </h2>
+
+                <div class="cards">
+                    <div class="card">
+                        <div class="thumb"></div>
+                        <h4>Rochester Food Bank</h4>
+                        <p>Food Distribution</p>
+                        <small>⌖ Rochester, NY<br>◷ 4 hours</small>
+                        <button>View Details</button>
+                    </div>
+
+                    <div class="card">
+                        <div class="thumb"></div>
+                        <h4>RIT Environmental Club</h4>
+                        <p>Park Cleanup</p>
+                        <small>⌖ Rochester, NY<br>◷ 3 hours</small>
+                        <button>View Details</button>
+                    </div>
+
+                    <div class="card">
+                        <div class="thumb"></div>
+                        <h4>Boys &amp; Girls Club</h4>
+                        <p>Youth Mentoring</p>
+                        <small>⌖ Rochester, NY<br>◷ 2 hours</small>
+                        <button>View Details</button>
+                    </div>
+                </div>
+            </main>
+
+        </div>
+    </body>
+</html>

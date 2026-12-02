@@ -1,0 +1,186 @@
+<html>
+    <head>
+    <style>
+        .topbar {
+            display: flex;
+            height: 50px; 
+            width: 100%; 
+            background-color: rgb(12, 48, 82); 
+            align-items: center;
+
+        }
+        .sidebar {
+            display: flex;
+            padding: 15px;
+            flex-direction: column;
+            background-color: white;
+            width: 180px;
+            min-height: 300px;
+            height: 51.48%;
+            justify-content: space-between;
+        }
+        .sidebar button {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-family: sans-serif;
+            border: 1px solid rgb(105, 120, 135);
+            border-radius: 15px;
+            background-color: white;
+            transition-duration: .4s;
+        }
+        .sidebar button:hover {
+            background-color: rgb(235, 245, 255);
+            color: white;
+            box-shadow: 0 4px 8px 0 rgb(105, 120, 135);
+            font-weight: bold;
+        }
+        .sidebar button.active {
+            background-color: rgb(232, 242, 255);
+            border-color: rgb(26, 111, 224);
+            font-weight: bold;
+        }
+        .sidebar button.active p {
+            color: rgb(26, 111, 224) !important;
+        }
+        .message_container {
+            display: flex;
+            flex-direction: column;
+            position: fixed;
+            top: 15%;
+            left: 15%;
+            gap: 20px;
+            width: 80%;
+            height: 70%;
+
+        }
+        .message_container button {
+            display: flex;
+            width: 100%;
+            background-color: white;
+            height: 100px;
+            box-shadow: 0 2px 4px rgba(0,0,0,.2);
+            border: 1px solid #dfe5ee;
+            border-radius: 15px;
+            gap: 20px;
+            align-items: center;
+            transition-duration: .4s;
+        }
+        .message_container button:hover {
+            box-shadow: 0 4px 8px 0 rgb(105, 120, 135);
+        }
+            
+        .icon {
+            display: flex;
+            background-color: rgb(235, 245, 255);
+            border: 1px solid #dfe5ee;
+            box-shadow: 0 3px 8px rgba(0,0,0,.18);
+            border-radius: 15px;
+           width: 50px;
+            height: 50px;
+            justify-content: center;
+            margin: 10px;
+            align-items: center; 
+        }
+        .icon p {
+            color: black;
+            font-family: sans-serif;
+        }
+        .textbox {
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-start;
+            align-items: flex-start;
+            gap: -3px;
+            width: 100px;
+            height: 75px;
+            font-family: sans-serif;
+            padding: 0;
+
+        }
+        .textbox h3 {
+            color: rgb(12, 48, 82);
+            white-space: nowrap;
+        }
+        .textbox p {
+            color: rgb(105, 120, 135);
+            margin-top: 0;
+            white-space: nowrap;
+        }
+        input {
+            color: rgb(105, 120, 135);
+        }
+    </style>
+    </head>
+
+        <body style = "background: rgb(248, 250, 252); padding: 0; margin: 0;">
+
+            <div class = "topbar">
+                <h3 style = "font-family: sans-serif; color: white; position: relative;
+                left: 50px;"> Service Link</h3>
+                <p style = "font-family: sans-serif; font-size: x-large; color: white; margin-left: 15%;">
+                    <strong>Messages</strong>
+                </p>
+            </div>
+
+            <div class = "sidebar">
+                <button onclick="window.location.href = 'welcome_screen.html'">
+                    <p style= "color: rgb(105, 120, 135);">⌂ Home</p>
+                </button>
+                <button onclick="window.location.href = 'oppurtunities.html'">
+                    <p style= "color: rgb(105, 120, 135);">▣ Opportunities</p>
+                </button>
+                <button class = "active" onclick="window.location.href = 'message_page.html'">
+                    <p style= "color: rgb(105, 120, 135);">▢ Messages</p>
+                </button>
+                <button onclick="window.location.href = 'user_profile.html'">
+                    <p style= "color: rgb(105, 120, 135);">♙ Profile</p>
+                </button>
+            </div>
+            <div class = "message_container">
+                <button>
+                    <div class = "icon">
+                        <p>ICON</p>
+                    </div>
+                    <div class = "textbox">
+                        <h3>ORG 1</h3>
+                        <p>Hello user</p>
+                    </div>
+
+
+                </button>
+                <button>
+                    <div class="icon">
+                        <p>ICON</p>
+                    </div>
+                    <div class = "textbox">
+                        <h3>ORG 2</h3>
+                        <p>Hello user. More desc Text</p>
+                    </div>
+                    
+
+                </button>
+                <button>
+                    <div class="icon">
+                        <p>ICON</p>
+                    </div>
+                    <div class = "textbox">
+                        <h3>ORG 3</h3>
+                        <p>Hello user. Even more desc text for you</p>
+                    </div>
+
+
+                </button>
+
+            </div>
+
+            <input placeholder = "⌕ Search opportunities, organizations..."
+                 style = "width: 80%; height: 50px; border: 1px solid rgb(105, 120, 135); padding: 0 20px;
+                font-family: sans-serif; border-radius: 15px; position: fixed; top: 7.4%; left: 15%; font-size: medium;
+                font-palette: rgb(105, 120, 135);">
+            </input>
+
+        </body>
+
+
+</html>
